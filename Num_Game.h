@@ -6,6 +6,7 @@
 #include <optional>
 #include <vector>
 
+
 class NumBoard : public bgf::Board<int> {
 private:
     static constexpr int BLANK = 0;
