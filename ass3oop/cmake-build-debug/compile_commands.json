@@ -1,0 +1,26 @@
+[
+{
+  "directory": "C:/Users/Aisha Ahmed/Desktop/ass3oop/cmake-build-debug",
+  "command": "C:\\Users\\AISHAA~1\\DOWNLO~1\\CLION2~1.2\\bin\\mingw\\bin\\G__~1.EXE -g -std=gnu++20 -fdiagnostics-color=always -o CMakeFiles\\ass3oop.dir\\main.cpp.obj -c \"C:\\Users\\Aisha Ahmed\\Desktop\\ass3oop\\main.cpp\"",
+  "file": "C:/Users/Aisha Ahmed/Desktop/ass3oop/main.cpp",
+  "output": "C:/Users/Aisha Ahmed/Desktop/ass3oop/cmake-build-debug/CMakeFiles/ass3oop.dir/main.cpp.obj"
+},
+{
+  "directory": "C:/Users/Aisha Ahmed/Desktop/ass3oop/cmake-build-debug",
+  "command": "C:\\Users\\AISHAA~1\\DOWNLO~1\\CLION2~1.2\\bin\\mingw\\bin\\G__~1.EXE -g -std=gnu++20 -fdiagnostics-color=always -o CMakeFiles\\ass3oop.dir\\XO_Game.cpp.obj -c \"C:\\Users\\Aisha Ahmed\\Desktop\\ass3oop\\XO_Game.cpp\"",
+  "file": "C:/Users/Aisha Ahmed/Desktop/ass3oop/XO_Game.cpp",
+  "output": "C:/Users/Aisha Ahmed/Desktop/ass3oop/cmake-build-debug/CMakeFiles/ass3oop.dir/XO_Game.cpp.obj"
+},
+{
+  "directory": "C:/Users/Aisha Ahmed/Desktop/ass3oop/cmake-build-debug",
+  "command": "C:\\Users\\AISHAA~1\\DOWNLO~1\\CLION2~1.2\\bin\\mingw\\bin\\G__~1.EXE -g -std=gnu++20 -fdiagnostics-color=always -o CMakeFiles\\ass3oop.dir\\Num_Game.cpp.obj -c \"C:\\Users\\Aisha Ahmed\\Desktop\\ass3oop\\Num_Game.cpp\"",
+  "file": "C:/Users/Aisha Ahmed/Desktop/ass3oop/Num_Game.cpp",
+  "output": "C:/Users/Aisha Ahmed/Desktop/ass3oop/cmake-build-debug/CMakeFiles/ass3oop.dir/Num_Game.cpp.obj"
+},
+{
+  "directory": "C:/Users/Aisha Ahmed/Desktop/ass3oop/cmake-build-debug",
+  "command": "C:\\Users\\AISHAA~1\\DOWNLO~1\\CLION2~1.2\\bin\\mingw\\bin\\G__~1.EXE -g -std=gnu++20 -fdiagnostics-color=always -o CMakeFiles\\ass3oop.dir\\Obstacles_Game.cpp.obj -c \"C:\\Users\\Aisha Ahmed\\Desktop\\ass3oop\\Obstacles_Game.cpp\"",
+  "file": "C:/Users/Aisha Ahmed/Desktop/ass3oop/Obstacles_Game.cpp",
+  "output": "C:/Users/Aisha Ahmed/Desktop/ass3oop/cmake-build-debug/CMakeFiles/ass3oop.dir/Obstacles_Game.cpp.obj"
+}
+]

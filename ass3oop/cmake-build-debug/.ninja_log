@@ -1,0 +1,19 @@
+# ninja log v6
+104	1176	8183818985762968	CMakeFiles/ass3oop.dir/main.cpp.obj	d85d4fa53b4d757f
+2266	2915	8182829043311215	ass3oop.exe	f96b75ca1c5cc5db
+27	431	8183820553702106	build.ninja	f22c6c577c2233af
+15	1155	8180500118719295	CMakeFiles/ass3oop.dir/XO_Game.cpp.obj	32b7fc573b322a64
+27	431	8183820553654800	C:/Users/Aisha Ahmed/Desktop/ass3oop/cmake-build-debug/cmake_install.cmake	f22c6c577c2233af
+39	2266	8182829021042742	CMakeFiles/ass3oop.dir/Num_Game.cpp.obj	15a1b11b4cde2d20
+2	565	8183820553702106	build.ninja	f22c6c577c2233af
+2	565	8183820553702106	C:/Users/Aisha Ahmed/Desktop/ass3oop/cmake-build-debug/cmake_install.cmake	f22c6c577c2233af
+4	885	8183821489673843	CMakeFiles/ass3oop.dir/Obstacles_Game.cpp.obj	5628e8e9b1abe088
+885	1477	8183821498476710	ass3oop.exe	6d577fbf9b7f703b
+16	1017	8183834126621739	CMakeFiles/ass3oop.dir/main.cpp.obj	d85d4fa53b4d757f
+1017	1366	8183834136628732	ass3oop.exe	6d577fbf9b7f703b
+34	1622	8183847559908849	CMakeFiles/ass3oop.dir/Obstacles_Game.cpp.obj	5628e8e9b1abe088
+26	1627	8183847559837491	CMakeFiles/ass3oop.dir/Num_Game.cpp.obj	15a1b11b4cde2d20
+17	1646	8183847559744035	CMakeFiles/ass3oop.dir/main.cpp.obj	d85d4fa53b4d757f
+1646	2191	8183847576021602	ass3oop.exe	6d577fbf9b7f703b
+4	1090	8183852117695398	CMakeFiles/ass3oop.dir/Obstacles_Game.cpp.obj	5628e8e9b1abe088
+1091	1528	8183852128566490	ass3oop.exe	6d577fbf9b7f703b
