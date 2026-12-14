@@ -5,7 +5,7 @@
 #include <fstream>
 #include <limits>
 
-// ==================== XOBoard ====================
+// ==================== WordBoard ====================
 
 WordBoard::WordBoard()
     : bgf::Board<char>(3, 3, BLANK)
@@ -22,7 +22,8 @@ WordBoard::WordBoard()
 
 bool WordBoard::is_valid_word(const std::string& word) const
 {
-    return words.count(word)>0;
+    std::string reverse(word.rbegin(), word.rend());
+    return words.count(word)>0||words.count(reverse)>0;
 }
 
 bool WordBoard::update_board(const bgf::Move<char>& move) {
