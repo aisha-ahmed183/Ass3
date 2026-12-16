@@ -22,6 +22,9 @@ public:
 };
 
 class NumConsoleUI : public bgf::ConsoleUI<int> {
+private:
+    bgf::PlayerType prompt_player_type_no_ai(const std::string& label);
+
 public:
     NumConsoleUI();
 
