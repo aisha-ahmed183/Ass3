@@ -123,7 +123,7 @@ std::optional<bgf::Move<int>> NumConsoleUI::get_human_move(const bgf::Player<int
     while (!(std::cin >> x >> y>>num) || x < 0 || x > 2 || y < 0 || y > 2||num<1 ||num>9) {
         std::cin.clear();
         std::cin.ignore(std::numeric_limits<std::streamsize>::max(), '\n');
-        std::cout << "Invalid input. Please enter x , y between 0 and 2 and number between 0 and 9: ";
+        std::cout << "Invalid input. Please enter x , y between 0 and 2 and number between 1 and 9: ";
     }
 
     return bgf::Move<int>(x, y, num );
