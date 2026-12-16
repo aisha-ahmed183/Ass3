@@ -1,0 +1,29 @@
+ninja_dyndep_version = 1.0
+build CMakeFiles\ass3oop.dir\main.cpp.obj: dyndep
+
+build CMakeFiles\ass3oop.dir\C_\Users\mosab\source\repos\aisha-ahmed183\Ass3\SUS.cpp.obj: dyndep
+
+build CMakeFiles\ass3oop.dir\C_\Users\mosab\source\repos\aisha-ahmed183\Ass3\FourInARow.cpp.obj: dyndep
+
+build CMakeFiles\ass3oop.dir\C_\Users\mosab\source\repos\aisha-ahmed183\Ass3\5x5_Game.cpp.obj: dyndep
+
+build CMakeFiles\ass3oop.dir\C_\Users\mosab\source\repos\aisha-ahmed183\Ass3\Word_Game.cpp.obj: dyndep
+
+build CMakeFiles\ass3oop.dir\Misere_TicTacToe.cpp.obj: dyndep
+
+build CMakeFiles\ass3oop.dir\Diamond_TicTacToe.cpp.obj: dyndep
+
+build CMakeFiles\ass3oop.dir\C_\Users\mosab\source\repos\aisha-ahmed183\Ass3\4x4Game.cpp.obj: dyndep
+
+build CMakeFiles\ass3oop.dir\C_\Users\mosab\source\repos\aisha-ahmed183\Ass3\PyramidGame.cpp.obj: dyndep
+
+build CMakeFiles\ass3oop.dir\Num_Game.cpp.obj: dyndep
+
+build CMakeFiles\ass3oop.dir\Obstacles_Game.cpp.obj: dyndep
+
+build CMakeFiles\ass3oop.dir\Infinity_TicTacToe.cpp.obj: dyndep
+
+build CMakeFiles\ass3oop.dir\Ultimate_TicTacToe.cpp.obj: dyndep
+
+build CMakeFiles\ass3oop.dir\C_\Users\mosab\source\repos\aisha-ahmed183\Ass3\MemoryTicTacToe.cpp.obj: dyndep
+

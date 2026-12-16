@@ -64,7 +64,7 @@ std::vector<bgf::Move<int>> ObstaclesBoard::get_valid_moves(int symbol) const {
 
 // UI
 
-ObstacleConsoleUI::ObstaclesConsoleUI()
+ObstaclesConsoleUI::ObstaclesConsoleUI()
 	: bgf::ConsoleUI<int>(3) {
 }
 

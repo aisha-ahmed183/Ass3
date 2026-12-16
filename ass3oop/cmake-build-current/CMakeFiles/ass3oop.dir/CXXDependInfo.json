@@ -1,0 +1,52 @@
+{
+	"bmi-installation" : null,
+	"compiler-frontend-variant" : "MSVC",
+	"compiler-id" : "MSVC",
+	"compiler-simulate-id" : "",
+	"config" : "Debug",
+	"cxx-modules" : {},
+	"database-info" : null,
+	"dir-cur-bld" : "C:/Users/mosab/source/repos/aisha-ahmed183/Ass3/ass3oop/cmake-build-current",
+	"dir-cur-src" : "C:/Users/mosab/source/repos/aisha-ahmed183/Ass3/ass3oop",
+	"dir-top-bld" : "C:/Users/mosab/source/repos/aisha-ahmed183/Ass3/ass3oop/cmake-build-current",
+	"dir-top-src" : "C:/Users/mosab/source/repos/aisha-ahmed183/Ass3/ass3oop",
+	"exports" : [],
+	"forward-modules-from-target-dirs" : [],
+	"include-dirs" : [],
+	"language" : "CXX",
+	"linked-target-dirs" : [],
+	"module-dir" : "C:/Users/mosab/source/repos/aisha-ahmed183/Ass3/ass3oop/cmake-build-current/CMakeFiles/ass3oop.dir",
+	"sources" : 
+	{
+		"CMakeFiles/ass3oop.dir/Diamond_TicTacToe.cpp.obj" : 
+		{
+			"language" : "CXX",
+			"source" : "C:/Users/mosab/source/repos/aisha-ahmed183/Ass3/ass3oop/Diamond_TicTacToe.cpp"
+		},
+		"CMakeFiles/ass3oop.dir/Misere_TicTacToe.cpp.obj" : 
+		{
+			"language" : "CXX",
+			"source" : "C:/Users/mosab/source/repos/aisha-ahmed183/Ass3/ass3oop/Misere_TicTacToe.cpp"
+		},
+		"CMakeFiles/ass3oop.dir/Num_Game.cpp.obj" : 
+		{
+			"language" : "CXX",
+			"source" : "C:/Users/mosab/source/repos/aisha-ahmed183/Ass3/ass3oop/Num_Game.cpp"
+		},
+		"CMakeFiles/ass3oop.dir/Obstacles_Game.cpp.obj" : 
+		{
+			"language" : "CXX",
+			"source" : "C:/Users/mosab/source/repos/aisha-ahmed183/Ass3/ass3oop/Obstacles_Game.cpp"
+		},
+		"CMakeFiles/ass3oop.dir/XO_Game.cpp.obj" : 
+		{
+			"language" : "CXX",
+			"source" : "C:/Users/mosab/source/repos/aisha-ahmed183/Ass3/ass3oop/XO_Game.cpp"
+		},
+		"CMakeFiles/ass3oop.dir/main.cpp.obj" : 
+		{
+			"language" : "CXX",
+			"source" : "C:/Users/mosab/source/repos/aisha-ahmed183/Ass3/ass3oop/main.cpp"
+		}
+	}
+}

@@ -1,0 +1,13 @@
+ninja_dyndep_version = 1.0
+build CMakeFiles\ass3oop.dir\main.cpp.obj: dyndep
+
+build CMakeFiles\ass3oop.dir\XO_Game.cpp.obj: dyndep
+
+build CMakeFiles\ass3oop.dir\Num_Game.cpp.obj: dyndep
+
+build CMakeFiles\ass3oop.dir\Obstacles_Game.cpp.obj: dyndep
+
+build CMakeFiles\ass3oop.dir\Misere_TicTacToe.cpp.obj: dyndep
+
+build CMakeFiles\ass3oop.dir\Diamond_TicTacToe.cpp.obj: dyndep
+

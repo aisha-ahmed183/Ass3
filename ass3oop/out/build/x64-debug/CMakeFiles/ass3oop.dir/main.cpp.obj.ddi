@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "CMakeFiles\\ass3oop.dir\\main.cpp.obj",
+            "outputs": [
+                "C:\\Users\\mosab\\source\\repos\\aisha-ahmed183\\Ass3\\ass3oop\\out\\build\\x64-debug\\vc140.pdb",
+                "CMakeFiles\\ass3oop.dir\\main.cpp.obj.ddi"
+            ],
+            "requires": []
+        }
+    ]
+}

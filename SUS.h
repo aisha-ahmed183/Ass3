@@ -11,7 +11,7 @@ private:
     int scoreS;
     int scoreU;
     int count_sus_sequences(int x, int y) const;
-public;
+public:
     SUSBoard();
     bool update_board(const bgf :: Move<char>& move) override;
     bool is_win(const bgf :: Player<char>& player) const override;

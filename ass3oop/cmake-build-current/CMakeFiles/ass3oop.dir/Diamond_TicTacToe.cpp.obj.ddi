@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "CMakeFiles\\ass3oop.dir\\Diamond_TicTacToe.cpp.obj",
+            "outputs": [
+                "C:\\Users\\mosab\\source\\repos\\aisha-ahmed183\\Ass3\\ass3oop\\cmake-build-current\\vc140.pdb",
+                "CMakeFiles\\ass3oop.dir\\Diamond_TicTacToe.cpp.obj.ddi"
+            ],
+            "requires": []
+        }
+    ]
+}

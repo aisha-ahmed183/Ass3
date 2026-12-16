@@ -1,8 +1,7 @@
 #include "SUS.h"
 #include <iostream>
 #include <limits>
-SUSBoard::SUSBoard(): bgf::Board<char>(3, 3, Blank), scoreS(0), scoreU(0){ 
-
+SUSBoard::SUSBoard(): bgf::Board<char>(3, 3, BLANK), scoreS(0), scoreU(0){
 }
 int SUSBoard::count_sus_sequences(int x, int y) const {
     int count = 0;
@@ -58,7 +57,7 @@ bool SUSBoard::is_win(const bgf::Player<char>& player) const{
 }
 
 bool SUSBoard::is_lose(const bgf::Player<char>& player) const{
-    if(n-moves < 9){
+    if(n_moves < 9){
         return false;
     }
     char opponent = (player.get_symbol() == 'S')? 'U' : 'S';
