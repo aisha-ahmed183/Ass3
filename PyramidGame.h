@@ -21,6 +21,9 @@ public:
 
 
 class PyramidConsoleUI : public bgf::ConsoleUI<char> {
+private:
+    bgf::PlayerType prompt_player_type_no_ai(const std::string& label);
+
 public:
     PyramidConsoleUI();
 
