@@ -2,20 +2,17 @@
 #include <algorithm>
 #include <iostream>
 #include <cctype>
-#include <filesystem>
 #include <fstream>
 #include <limits>
-#include <stdexcept>
 
 // ==================== WordBoard ====================
 
 WordBoard::WordBoard()
     : bgf::Board<char>(3, 3, BLANK)
 {
-    const auto dictionary_path = std::filesystem::path(__FILE__).parent_path() / "dic.txt";
-    std::ifstream file(dictionary_path);
-    if (!file) {
-        throw std::runtime_error("Unable to open dictionary: " + dictionary_path.string());
+     std::ifstream file("dic.txt");
+    if (!file){
+    std::cout << "Error opening file." << std::endl;
     }
     std::string word;
     while (file >> word){
