@@ -3,7 +3,7 @@
 #include <iostream>
 #include <limits>
 
-// ==================== XOBoard ====================
+// ==================== 5x5Board ====================
 
 Board5x5::Board5x5()
     : bgf::Board<char>(5, 5, BLANK) {
@@ -77,7 +77,7 @@ std::vector<bgf::Move<char>> Board5x5::get_valid_moves(char symbol) const {
     return moves;
 }
 
-// ==================== XOConsoleUI ====================
+// ==================== 5x5ConsoleUI ====================
 
 ConsoleUI5x5::ConsoleUI5x5()
     : bgf::ConsoleUI<char>(3) {
